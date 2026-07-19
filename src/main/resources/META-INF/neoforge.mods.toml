@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All rights reserved"
+
+[[mods]]
+modId="hektordungeons"
+version="1.0.0"
+displayName="Hektor Dungeons Mod"
+logoFile="logo.png"
+authors="Hektor"
+description='''
+A massive collection of incredible dungeons, structures, and towns for Minecraft!
+Includes custom Aztec, Crimson, Desert, Haunted, and Pirate themed structures.
+'''
+
+[[dependencies.hektordungeons]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.hektordungeons]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
